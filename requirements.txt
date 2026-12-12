@@ -1,0 +1,2 @@
+apify-client>=2.5,<3
+pandas>=2.2,<4

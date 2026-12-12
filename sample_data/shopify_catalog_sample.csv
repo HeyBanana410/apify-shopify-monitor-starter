@@ -1,0 +1,6 @@
+source_id,handle,title,price,currency,available,variants,change_type,discount_amount,discount_pct,days_since_published,in_stock_variants_count,total_variants_count,price_delta,restock_alert
+demo_store_01,trail-runner,Trail Runner,95.0,USD,True,"[{""id"": 7001, ""price"": 95.0, ""available"": true, ""inventory_quantity"": 8, ""discount_amount"": null, ""discount_pct"": null}]",price_drop,,,6,1,1,-15,False
+demo_store_01,wool-sneaker,Wool Sneaker,110.0,USD,True,"[{""id"": 7002, ""price"": 110.0, ""available"": true, ""inventory_quantity"": 8, ""discount_amount"": null, ""discount_pct"": null}]",price_increase,,,7,1,1,10,False
+demo_store_01,everyday-sock,Everyday Sock,18.0,USD,True,"[{""id"": 7003, ""price"": 18.0, ""available"": true, ""inventory_quantity"": 8, ""discount_amount"": null, ""discount_pct"": null}]",restock,,,8,1,1,0,True
+demo_store_01,lightweight-jacket,Lightweight Jacket,140.0,USD,True,"[{""id"": 7004, ""price"": 140.0, ""available"": true, ""inventory_quantity"": 8, ""discount_amount"": null, ""discount_pct"": null}]",new_arrival,,,9,1,1,,False
+demo_store_01,trail-cap,Trail Cap,25.0,USD,False,"[{""id"": 7005, ""price"": 25.0, ""available"": false, ""inventory_quantity"": 0, ""discount_amount"": null, ""discount_pct"": null}]",out_of_stock,,,10,0,1,0,False
